@@ -42,20 +42,6 @@ The `data/` folder is listed in `.gitignore`, so the vector data is **not includ
 
 The facilities list leaves out temporary venues, water venues, and venues outside Los Angeles (such as Trestles).
 
-## How to reproduce
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/cuvlin/eds220-beyond-tresles.git
-   ```
-2. Put the urban-area shapefile and `la28-facilities.csv` in `data/` as shown above.
-3. Install the Python packages used (for example in the course `eds220-env` conda environment):
-   ```bash
-   conda install -c conda-forge geopandas rioxarray xarray pystac-client planetary-computer contextily matplotlib pandas numpy shapely
-   ```
-4. Open `beyond_trestles.ipynb` and run all cells from the project root.
-
-Planetary Computer search results can change, and signed asset links expire. If a scene fails to open, re-run the search cell to get fresh links. Check that `items[10]` still points to `LC08_L2SP_041036_20260821_02_T1` before running the analysis.
 
 ## Author
 
